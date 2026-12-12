@@ -121,8 +121,7 @@ main {
   filter: saturate(0.4) brightness(0.8);
 }
 /* прозрачная надппись */
-.card__label 
-{ 
+.card__label { 
   position: absolute;
   inset-block-start: var(--label-offset);
   inset-inline-end: var(--label-offset);
