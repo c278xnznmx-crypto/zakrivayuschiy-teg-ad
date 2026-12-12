@@ -1,1 +1,60 @@
 /* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+
+:root {
+  /* цвета */
+  --accent-color: #000;
+  --button-text-color: #fff;
+  --contour-color: #000;
+  --animation-fill-color: #ff0000;
+
+  /* шрифты */
+  --font-inter: 'Inter', sans-serif;
+  --font-press-start-2p: 'PressStart2P', monospace;
+
+  --card-text-weight: 400;
+  --card-title-weight: 785;
+
+  /* фон */
+  --page-bg:
+    repeating-linear-gradient(to right, #d3d3d3 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(to bottom, #d3d3d3 0 2px, transparent 2px 4px),
+    linear-gradient(to bottom, #e7e7e7 0.01%, #1a1a1a);
+
+  /* блок и шапка */
+  --block-width: clamp(320px, 100%, 700px);
+  --header-height: clamp(327px, 279.7px + 12.6vw, 368px);
+  --header-logo-size: clamp(46px, 25.2px + 5.54vw, 64px);
+  --header-title-size: clamp(14px, 4.8px + 2.46vw, 22px);
+  --header-gap: clamp(12px, 5.5px + 1.7vw, 18px);
+  --page-top-offset: 100px;
+  --block-gap: 100px;
+  --cards-gap: 50px;
+
+  /* карточка */
+  --card-title-size: 20px;
+  --card-text-size: 16px;
+  --card-padding: 12px;
+  --card-title-padding: 2px 8px;
+
+  /* лейбл на карточке */
+  --label-stroke-color: #fff;
+  --label-opacity: 0.5;
+  --label-font-size: 14px;
+  --label-offset: 20px;
+
+  /* модальное окно */
+  --backdrop-color: rgba(0, 0, 0, 0.75);
+  --dialog-width: min(calc(100vw - 32px), 357px);
+  --dialog-padding: 30px;
+  --dialog-row-gap: 30px;
+  --dialog-column-gap: 20px;
+  --dialog-text-size: 14px;
+}
+
+@media (width <= 375px) {
+  :root {
+    /* модальное окно на мобильном */
+    --dialog-width: calc(100vw - 34px);
+    --dialog-padding: 30px 40px;
+  }
+}
